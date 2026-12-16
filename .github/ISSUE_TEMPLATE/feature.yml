@@ -1,0 +1,22 @@
+name: Feature
+description: Something new for a customer or for the team
+labels: ["type: feature"]
+body:
+  - type: input
+    id: area
+    attributes:
+      label: Product and area
+      description: For example "OpenAlbedo, map" or "Invar, core".
+    validations:
+      required: true
+  - type: textarea
+    id: who
+    attributes:
+      label: Who needs it and why
+    validations:
+      required: true
+  - type: textarea
+    id: done
+    attributes:
+      label: How we know it is done
+      description: What a reviewer can run or see.
